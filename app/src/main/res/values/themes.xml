@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.KidTacToe" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <style name="Theme.KidTacToe.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#FFF9E6</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_logo</item>
+        <item name="postSplashScreenTheme">@style/Theme.KidTacToe</item>
+    </style>
+</resources>
